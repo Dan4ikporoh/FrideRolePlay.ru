@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Пополнение счета - FRIDE RolePlay</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
+</head>
+<body class="donate-page-body">
+
+    <!-- Шапка -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">FRIDE <span>ROLEPLAY</span></div>
+            <nav class="navigation">
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="index.html#start">Как начать играть</a></li>
+                    <li><a href="donate.html" class="active">Донат</a></li>
+                </ul>
+            </nav>
+            <button id="login-modal-btn" class="login-button">Личный кабинет</button>
+        </div>
+    </header>
+
+    <!-- Форма доната -->
+    <main class="donate-container">
+        <div class="donate-form">
+            <h2>Пополнение счета</h2>
+            <p>Пожалуйста, укажите никнейм вашего персонажа и желаемую сумму пополнения.</p>
+            <form id="donation-form">
+                <input type="text" placeholder="Имя_Фамилия персонажа" required>
+                <input type="number" placeholder="Сумма в рублях" required min="10">
+                <button type="submit" class="cta-button">Продолжить</button>
+            </form>
+        </div>
+    </main>
+
+    <!-- Подвал (ИЗМЕНЕН) -->
+    <footer class="footer">
+        <div class="container">
+            <div class="logo">FRIDE <span>ROLEPLAY</span></div>
+            <div class="social-links">
+                <a href="https://vk.com/frideroleplay11" target="_blank" title="ВКонтакте"><i class="fab fa-vk"></i></a>
+                <a href="https://web.telegram.org/k/#@FRIDEROLEPLAYBot" target="_blank" title="Telegram"><i class="fab fa-telegram"></i></a>
+            </div>
+             <p class="copyright">&copy; 2026 FRIDE RolePlay. Все права защищены.</p>
+        </div>
+    </footer>
+    
+    <!-- Модальное окно и скрипт нужны и тут, чтобы кнопка "Личный кабинет" работала -->
+    <div id="login-modal" class="modal-overlay">
+        <div class="modal-content">
+            <h2 id="modal-title">Личный кабинет</h2>
+            <form id="login-form">
+                <input type="text" placeholder="Введите логин" required>
+                <input type="password" placeholder="Введите пароль" required>
+                <select required>
+                    <option value="" disabled selected>Выберите сервер</option>
+                    <option value="1">FRIDE | Central Server</option>
+                    <option value="2">FRIDE | Southern Server</option>
+                    <option value="3">FRIDE | Ural Server</option>
+                </select>
+                <button type="submit" class="cta-button">Продолжить</button>
+            </form>
+            <button id="close-modal-btn" class="close-button">Вернуться назад</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+
+</body>
+</html>

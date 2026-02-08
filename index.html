@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FRIDE RolePlay - Твой мир в CRMP</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">FRIDE <span>ROLEPLAY</span></div>
+            <nav class="navigation">
+                <ul>
+                    <li><a href="index.html" class="active">Главная</a></li>
+                    <li><a href="#start">Как начать играть</a></li>
+                    <li><a href="donate.html">Донат</a></li>
+                </ul>
+            </nav>
+            <button id="login-modal-btn" class="login-button">Личный кабинет</button>
+        </div>
+    </header>
+
+    <!-- Главный экран -->
+    <main class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1>ПОГРУЗИСЬ В УНИКАЛЬНЫЙ МИР</h1>
+            <p>Начни свою историю на лучшем CRMP проекте FRIDE RolePlay</p>
+            <a href="#" class="cta-button">Начать игру</a>
+        </div>
+    </main>
+
+    <!-- Обертка для контента с белым фоном -->
+    <div class="content-wrapper">
+        <section class="monitoring">
+            <div class="container">
+                <h2>МОНИТОРИНГ СЕРВЕРОВ</h2>
+                <div class="server-list">
+                    <div class="server-item">
+                        <h3>FRIDE | Central Server</h3>
+                        <div class="player-bar"><div class="player-progress" data-percent="75"></div></div>
+                        <p class="player-count">Онлайн: 753 / 1000</p>
+                    </div>
+                    <div class="server-item">
+                        <h3>FRIDE | Southern Server</h3>
+                        <div class="player-bar"><div class="player-progress" data-percent="64"></div></div>
+                        <p class="player-count">Онлайн: 641 / 1000</p>
+                    </div>
+                     <div class="server-item">
+                        <h3>FRIDE | Ural Server</h3>
+                        <div class="player-bar"><div class="player-progress" data-percent="81"></div></div>
+                        <p class="player-count">Онлайн: 812 / 1000</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+    
+    <!-- Обертка для контента с белым фоном -->
+    <div class="content-wrapper">
+        <section id="start" class="how-to-start">
+            <div class="container">
+                <h2>КАК НАЧАТЬ ИГРАТЬ НА FRIDE RP</h2>
+                <div class="steps-grid">
+                    <div class="step"><div class="step-number">1</div><h3>СКАЧАЙТЕ ЛАУНЧЕР</h3><p>Загрузите наш официальный лаунчер, который установит все необходимые файлы.</p></div>
+                    <div class="step"><div class="step-number">2</div><h3>УСТАНОВИТЕ ИГРУ</h3><p>Следуйте простым инструкциям в установщике. Процесс полностью автоматизирован.</p></div>
+                    <div class="step"><div class="step-number">3</div><h3>НАЧНИТЕ СВОЮ ИСТОРИЮ</h3><p>Заходите на любой из наших серверов и начните свой путь к вершине!</p></div>
+                </div>
+            </div>
+        </section>
+    </div>
+    
+    <!-- Подвал сайта (ИЗМЕНЕН) -->
+    <footer class="footer">
+        <div class="container">
+            <div class="logo">FRIDE <span>ROLEPLAY</span></div>
+            <div class="social-links">
+                <a href="https://vk.com/frideroleplay11" target="_blank" title="ВКонтакте"><i class="fab fa-vk"></i></a>
+                <a href="https://web.telegram.org/k/#@FRIDEROLEPLAYBot" target="_blank" title="Telegram"><i class="fab fa-telegram"></i></a>
+            </div>
+            <p class="copyright">&copy; 2026 FRIDE RolePlay. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <!-- Модальное окно для входа -->
+    <div id="login-modal" class="modal-overlay">
+        <div class="modal-content">
+            <h2 id="modal-title">Личный кабинет</h2>
+            <form id="login-form">
+                <input type="text" placeholder="Введите логин" required>
+                <input type="password" placeholder="Введите пароль" required>
+                <select required>
+                    <option value="" disabled selected>Выберите сервер</option>
+                    <option value="1">FRIDE | Central Server</option>
+                    <option value="2">FRIDE | Southern Server</option>
+                    <option value="3">FRIDE | Ural Server</option>
+                </select>
+                <button type="submit" class="cta-button">Продолжить</button>
+            </form>
+            <button id="close-modal-btn" class="close-button">Вернуться назад</button>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
